@@ -10,3 +10,4 @@ paperurl:
 citation: 'Russell Lopez. (2026). &quot;ETF Analysis.&quot;.'
 author_profile: false
 ---
+In progress...
