@@ -10,4 +10,4 @@ paperurl:
 citation: 'Russell Lopez. (2026). &quot;ETF Analysis.&quot;.'
 author_profile: false
 ---
-Currently working on this project as part of my general interview preparation and fine-tuning my ETF & fund analysis reporting. Expected to be finished by 12/18/2026. (perhaps sooner!)
+Currently working on this project as part of my general interview preparation and fine-tuning my ETF & fund analysis reporting. Expected to be finished very soon! 
